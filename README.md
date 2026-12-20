@@ -55,7 +55,7 @@ The API uses port 8080 and the client uses http://localhost:3000.
 | `MONGO_URI` | MongoDB connection string |
 | `PORT` | API port, 8080 if not set |
 
-`backend/.env` is tracked by Git and contains only a placeholder. Do not commit a real connection string.
+Copy `backend/.env.example` to `backend/.env` first. The `.env` file is ignored by Git.
 
 ## API
 
